@@ -1,0 +1,5 @@
+a) el - significa que el atributo es privado , solo visible para la clase.
+a) el + significa que el atributo es publico , visible para cualquier clase.
+b) Disponible es de tipo booleano, es decir puede ser verdadero o falso.
+c) el metodo ToString() devuelve una cadena de texto con la informacion del objeto.
+
