@@ -1,11 +1,10 @@
 ﻿using examen_musicstore;
-static void main (String[] args) {
 
     List<Album> albums = new List<Album>();
 
-    Album album1 = new Album("The Dark Side of the Moon", "Pink Floyd", 1973, true);
-    Album album2 = new Album("Abbey Road", "The Beatles", 1969, true);
-    Album album3 = new Album("Thriller", "Michael Jackson", 1982, false);
+    albums.Add(new Album("The Dark Side of the Moon", "Pink Floyd", 1973, true));
+    albums.Add(new Album("Abbey Road", "The Beatles", 1969, true));
+    albums.Add(new Album("Thriller", "Michael Jackson", 1982, false));
 
     foreach (Album album in albums)
     {
@@ -23,15 +22,14 @@ static void main (String[] args) {
     Console.WriteLine(DateTime.Now.ToShortDateString());
 
     GuardarAlbums(albums, @"C:\Users\Wilman Martins\Desktop\albums.txt");
-}
 
 static void GuardarAlbums(List<Album> albums, string ruta)
 {
     StreamWriter writer = File.CreateText(ruta);
 
-    foreach(Album album in albums)
+    foreach (Album album in albums)
     {
-        Console.WriteLine(album.getTitulo()+";"+album.getArtista()+";"+album.getAnyo()+";"+album.isDisponible());
+       writer.WriteLine(album.getTitulo() + ";" + album.getArtista() + ";" + album.getAnyo() + ";" + album.isDisponible());
     }
     writer.Close();
 }
